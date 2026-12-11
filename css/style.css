@@ -1,0 +1,23 @@
+:root{--bg:#080a1c;--card:#141738;--text:#eef0ff;--line:#8b7bff3d}
+:root[data-theme=light]{--bg:#eef0ff;--card:#fff;--text:#14163a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,sans-serif}
+button,input,select{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+button{cursor:pointer;transition:transform .15s,box-shadow .15s}button:hover{box-shadow:0 0 12px #6a5cff}button:active{transform:scale(.95)}
+.on{background:linear-gradient(120deg,#7b3ff2,#0a8fd8);color:#fff}
+header{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:10px 4%;background:var(--bg);border-bottom:1px solid var(--line)}
+nav{display:flex;flex-wrap:wrap;gap:6px;flex:1}#burger{display:none}
+main{padding:20px 4%;animation:in .3s}
+.hero{padding:7vh 24px;border-radius:24px;background:radial-gradient(circle at 80% 30%,#00b7ff88,transparent 40%),linear-gradient(120deg,#26106b,#0b1d55);color:#fff}
+.hero h1{font-size:clamp(2rem,7vw,4.5rem);line-height:1;margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;transition:transform .2s}.card:hover{transform:translateY(-5px)}
+.thumb{font-size:64px;text-align:center;border-radius:12px;background:linear-gradient(135deg,#3b1d8f,#07679c)}
+.card h3,.card p{margin:6px 0}.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+dialog{background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:20px;width:min(560px,96vw);animation:in .25s}dialog::backdrop{background:#000b}
+#stage{position:relative;text-align:center;margin:10px 0}canvas{width:100%;max-width:400px;background:#05061a;border-radius:12px;touch-action:none}
+.board{display:grid;gap:5px;max-width:400px;margin:10px auto}.board button{aspect-ratio:1;padding:0;font-size:clamp(14px,5vw,28px)}
+.big{width:100%;min-height:200px;font-size:24px}
+.cover{position:absolute;inset:0;display:grid;place-content:center;gap:10px;background:#05061ad9;color:#fff;font-size:28px;animation:in .3s}
+#toast{position:fixed;right:12px;bottom:12px;z-index:9}#toast div{background:#7b3ff2;color:#fff;padding:12px 18px;border-radius:12px;animation:in .3s}
+.still *{animation:none!important;transition:none!important}
+@keyframes in{from{opacity:0;transform:translateY(12px)}}
